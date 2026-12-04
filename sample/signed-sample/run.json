@@ -1,0 +1,380 @@
+{
+  "label": "Recomputes a study of work delegated to agents: each unit's task, authority, observed duration from its run record, result, rework and human reviewer, with estimated and observed effort kept apart and time saved counted only against a measured baseline.",
+  "public_key_b64": "jerqOxjl2Jr3aABkAGvF4V9Asct/Y2uDnMqTDV90eOE=",
+  "records": [
+    {
+      "checks": [
+        {
+          "detail": "task by 'human:dev-ana' under grant 'G-1' for 'bugfix'",
+          "id": "unit.U1.authorised",
+          "ok": true
+        },
+        {
+          "detail": "run record afafafafafaf for 'agent:coding-agent'",
+          "id": "unit.U1.run_record",
+          "ok": true
+        },
+        {
+          "detail": "stated 18.0 min, run record 18.0 min",
+          "id": "unit.U1.observed_duration",
+          "ok": true
+        },
+        {
+          "detail": "result 'accepted', reviewer 'human:tech-lead'",
+          "id": "unit.U1.reviewed",
+          "ok": true
+        },
+        {
+          "detail": "no rework recorded for a unit that was not reworked",
+          "id": "unit.U1.rework",
+          "ok": true
+        },
+        {
+          "detail": "task by 'human:dev-ana' under grant 'G-1' for 'test_writing'",
+          "id": "unit.U2.authorised",
+          "ok": true
+        },
+        {
+          "detail": "run record bfbfbfbfbfbf for 'agent:coding-agent'",
+          "id": "unit.U2.run_record",
+          "ok": true
+        },
+        {
+          "detail": "stated 25.0 min, run record 25.0 min",
+          "id": "unit.U2.observed_duration",
+          "ok": true
+        },
+        {
+          "detail": "result 'reworked', reviewer 'human:tech-lead'",
+          "id": "unit.U2.reviewed",
+          "ok": true
+        },
+        {
+          "detail": "rework 20.0 min by 'human:dev-ana'",
+          "id": "unit.U2.rework",
+          "ok": true
+        },
+        {
+          "detail": "task by 'human:dev-ana' under grant 'G-1' for 'refactor'",
+          "id": "unit.U3.authorised",
+          "ok": true
+        },
+        {
+          "detail": "run record cfcfcfcfcfcf for 'agent:coding-agent'",
+          "id": "unit.U3.run_record",
+          "ok": true
+        },
+        {
+          "detail": "stated 42.0 min, run record 42.0 min",
+          "id": "unit.U3.observed_duration",
+          "ok": true
+        },
+        {
+          "detail": "result 'accepted', reviewer 'human:tech-lead'",
+          "id": "unit.U3.reviewed",
+          "ok": true
+        },
+        {
+          "detail": "no rework recorded for a unit that was not reworked",
+          "id": "unit.U3.rework",
+          "ok": true
+        },
+        {
+          "detail": "task by 'human:dev-ana' under grant 'G-1' for 'bugfix'",
+          "id": "unit.U4.authorised",
+          "ok": true
+        },
+        {
+          "detail": "run record dfdfdfdfdfdf for 'agent:coding-agent'",
+          "id": "unit.U4.run_record",
+          "ok": true
+        },
+        {
+          "detail": "stated 11.0 min, run record 11.0 min",
+          "id": "unit.U4.observed_duration",
+          "ok": true
+        },
+        {
+          "detail": "result 'rejected', reviewer 'human:tech-lead'",
+          "id": "unit.U4.reviewed",
+          "ok": true
+        },
+        {
+          "detail": "no rework recorded for a unit that was not reworked",
+          "id": "unit.U4.rework",
+          "ok": true
+        },
+        {
+          "detail": "task by 'human:dev-ana' under grant 'G-1' for 'docs'",
+          "id": "unit.U5.authorised",
+          "ok": true
+        },
+        {
+          "detail": "run record efefefefefef for 'agent:coding-agent'",
+          "id": "unit.U5.run_record",
+          "ok": true
+        },
+        {
+          "detail": "stated 7.5 min, run record 7.5 min",
+          "id": "unit.U5.observed_duration",
+          "ok": true
+        },
+        {
+          "detail": "result 'accepted', reviewer 'human:tech-lead'",
+          "id": "unit.U5.reviewed",
+          "ok": true
+        },
+        {
+          "detail": "no rework recorded for a unit that was not reworked",
+          "id": "unit.U5.rework",
+          "ok": true
+        },
+        {
+          "detail": "stated [5, 3, 1, 1], recomputed [5, 3, 1, 1]",
+          "id": "published.counts",
+          "ok": true
+        },
+        {
+          "detail": "stated 0.2, recomputed 0.2",
+          "id": "published.rework_rate",
+          "ok": true
+        },
+        {
+          "detail": "stated 103.5, recomputed 103.5",
+          "id": "published.agent_minutes",
+          "ok": true
+        },
+        {
+          "detail": "stated 20.0, recomputed 20.0",
+          "id": "published.rework_minutes",
+          "ok": true
+        },
+        {
+          "detail": "stated 555.0, recomputed 555.0",
+          "id": "published.estimated_minutes",
+          "ok": true
+        },
+        {
+          "detail": "observed time saved stated 112.0 over 2 units; recomputed 112.0 over 2 units with a measured baseline",
+          "id": "separation.time_saved",
+          "ok": true
+        },
+        {
+          "detail": "method ['baseline', 'estimate_method', 'sample', 'unit_definition']",
+          "id": "published.method",
+          "ok": true
+        },
+        {
+          "detail": "claimed True, computed True",
+          "id": "claims.durations_observed",
+          "ok": true
+        },
+        {
+          "detail": "claimed True, computed True",
+          "id": "claims.estimates_separated",
+          "ok": true
+        },
+        {
+          "detail": "claimed True, computed True",
+          "id": "claims.method_published",
+          "ok": true
+        },
+        {
+          "detail": "claimed True, computed True",
+          "id": "claims.outcomes_reviewed",
+          "ok": true
+        },
+        {
+          "detail": "claimed True, computed True",
+          "id": "claims.units_authorised",
+          "ok": true
+        }
+      ],
+      "created_at": "2026-11-13T03:32:51Z",
+      "engine": "a75-075/1.0.0",
+      "extra": {
+        "agent_minutes": 103.5,
+        "baseline_units": 2,
+        "computed": {
+          "durations_observed": true,
+          "estimates_separated": true,
+          "method_published": true,
+          "outcomes_reviewed": true,
+          "units_authorised": true
+        },
+        "estimated_minutes": 555.0,
+        "observed_time_saved": 112.0,
+        "rework_rate": 0.2,
+        "units": 5
+      },
+      "failed": [],
+      "label": "Recomputes a study of work delegated to agents: each unit's task, authority, observed duration from its run record, result, rework and human reviewer, with estimated and observed effort kept apart and time saved counted only against a measured baseline.",
+      "prev_record_hash": "c5a33f963bda9af4a1bdb0c1e9f3a0dc89e4e6adaaa79c7734494b36c56589f0",
+      "public_key_b64": "jerqOxjl2Jr3aABkAGvF4V9Asct/Y2uDnMqTDV90eOE=",
+      "record_hash": "1e04e19be237f4bbaaec3b0c23bc2e6325c336c4f43252c779b7ff933092afb4",
+      "schema": "cain42.a75.delegation.record.v1",
+      "signature_b64": "6tYw2BrUfwHlfCUzzmE32GNLCcTKL/2dCZm/icNSDVN6TNlFtGvJe/VGVQnw/0EbriR86xl5WtqNyeUeDogNDQ==",
+      "sku": "CAIN-A75-075",
+      "subject": {
+        "claims": {
+          "durations_observed": true,
+          "estimates_separated": true,
+          "method_published": true,
+          "outcomes_reviewed": true,
+          "units_authorised": true
+        },
+        "grants": {
+          "G-1": {
+            "by": "human:dev-ana",
+            "scope": "repo:web-app",
+            "task_kinds": [
+              "bugfix",
+              "test_writing",
+              "refactor",
+              "docs"
+            ],
+            "valid_from": 0.0,
+            "valid_to": 100000.0
+          }
+        },
+        "method": {
+          "baseline": "two tickets also done by a human in a timed run",
+          "estimate_method": "team planning-poker estimate before delegation",
+          "sample": "every delegated ticket in one sprint, none excluded",
+          "unit_definition": "one ticket delegated end to end"
+        },
+        "published": {
+          "accepted": 3,
+          "agent_minutes": 103.5,
+          "estimated_minutes": 555.0,
+          "rejected": 1,
+          "rework_minutes": 20.0,
+          "rework_rate": 0.2,
+          "reworked": 1,
+          "time_saved": {
+            "basis": "observed",
+            "minutes": 112.0,
+            "units": 2
+          },
+          "units": 5
+        },
+        "run_records": {
+          "afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf": {
+            "agent": "agent:coding-agent",
+            "ended_at": 2080.0,
+            "started_at": 1000.0
+          },
+          "bfbfbfbfbfbfbfbfbfbfbfbfbfbfbfbfbfbfbfbfbfbfbfbfbfbfbfbfbfbfbfbf": {
+            "agent": "agent:coding-agent",
+            "ended_at": 6500.0,
+            "started_at": 5000.0
+          },
+          "cfcfcfcfcfcfcfcfcfcfcfcfcfcfcfcfcfcfcfcfcfcfcfcfcfcfcfcfcfcfcfcf": {
+            "agent": "agent:coding-agent",
+            "ended_at": 11520.0,
+            "started_at": 9000.0
+          },
+          "dfdfdfdfdfdfdfdfdfdfdfdfdfdfdfdfdfdfdfdfdfdfdfdfdfdfdfdfdfdfdfdf": {
+            "agent": "agent:coding-agent",
+            "ended_at": 14660.0,
+            "started_at": 14000.0
+          },
+          "efefefefefefefefefefefefefefefefefefefefefefefefefefefefefefefef": {
+            "agent": "agent:coding-agent",
+            "ended_at": 20450.0,
+            "started_at": 20000.0
+          }
+        },
+        "schema": "cain42.a75.delegation.review.v1",
+        "study": "study:team-delegation-2026-11",
+        "units": [
+          {
+            "agent": "agent:coding-agent",
+            "agent_minutes": 18.0,
+            "baseline_observed_minutes": 95.0,
+            "delegated_by": "human:dev-ana",
+            "estimated_minutes": 120.0,
+            "grant": "G-1",
+            "id": "U1",
+            "result": "accepted",
+            "reviewer": "human:tech-lead",
+            "run_record_sha256": "afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf",
+            "started_at": 1000.0,
+            "task_kind": "bugfix",
+            "task_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "agent": "agent:coding-agent",
+            "agent_minutes": 25.0,
+            "baseline_observed_minutes": 80.0,
+            "delegated_by": "human:dev-ana",
+            "estimated_minutes": 90.0,
+            "grant": "G-1",
+            "id": "U2",
+            "result": "reworked",
+            "reviewer": "human:tech-lead",
+            "rework": {
+              "by": "human:dev-ana",
+              "minutes": 20.0
+            },
+            "run_record_sha256": "bfbfbfbfbfbfbfbfbfbfbfbfbfbfbfbfbfbfbfbfbfbfbfbfbfbfbfbfbfbfbfbf",
+            "started_at": 5000.0,
+            "task_kind": "test_writing",
+            "task_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+          },
+          {
+            "agent": "agent:coding-agent",
+            "agent_minutes": 42.0,
+            "delegated_by": "human:dev-ana",
+            "estimated_minutes": 240.0,
+            "grant": "G-1",
+            "id": "U3",
+            "result": "accepted",
+            "reviewer": "human:tech-lead",
+            "run_record_sha256": "cfcfcfcfcfcfcfcfcfcfcfcfcfcfcfcfcfcfcfcfcfcfcfcfcfcfcfcfcfcfcfcf",
+            "started_at": 9000.0,
+            "task_kind": "refactor",
+            "task_sha256": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc"
+          },
+          {
+            "agent": "agent:coding-agent",
+            "agent_minutes": 11.0,
+            "delegated_by": "human:dev-ana",
+            "estimated_minutes": 60.0,
+            "grant": "G-1",
+            "id": "U4",
+            "result": "rejected",
+            "reviewer": "human:tech-lead",
+            "run_record_sha256": "dfdfdfdfdfdfdfdfdfdfdfdfdfdfdfdfdfdfdfdfdfdfdfdfdfdfdfdfdfdfdfdf",
+            "started_at": 14000.0,
+            "task_kind": "bugfix",
+            "task_sha256": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd"
+          },
+          {
+            "agent": "agent:coding-agent",
+            "agent_minutes": 7.5,
+            "delegated_by": "human:dev-ana",
+            "estimated_minutes": 45.0,
+            "grant": "G-1",
+            "id": "U5",
+            "result": "accepted",
+            "reviewer": "human:tech-lead",
+            "run_record_sha256": "efefefefefefefefefefefefefefefefefefefefefefefefefefefefefefefef",
+            "started_at": 20000.0,
+            "task_kind": "docs",
+            "task_sha256": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+          }
+        ]
+      },
+      "subject_sha256": "5d78b4f943323440fb26ba9c3e9fb4e644ddb4786aef249d27ba6c73cc974951",
+      "verdict": "SOUND"
+    }
+  ],
+  "run_hash": "8fc51effff5cb2978d26682ef8c1f226f780815dcda438038e320924d7b78386",
+  "schema": "cain42.a75.delegation.run.v1",
+  "sku": "CAIN-A75-075",
+  "verdict": "VERIFIED",
+  "verdicts": [
+    "SOUND"
+  ]
+}
